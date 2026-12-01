@@ -1,0 +1,184 @@
+{
+  "titulo": "Interrail",
+  "paradas": [
+    {
+      "id": "barcelona", "nombre": "Barcelona", "pais": "España", "lat": 41.39, "lon": 2.17,
+      "mapa": "barcelona", "monumento": "sagrada",
+      "tema": {"cesped": "#8fc267", "adoquin": "#e6cfae", "agua": "#3f9fd0", "arboles": "palmera",
+               "muros": ["#f0d9a8", "#e8b88a", "#f4e6c8", "#d99f77"], "tejados": ["#c8693f", "#b5573a"],
+               "tejado": "plano", "pisos": 3},
+      "personaje": {"nombre": "Montse", "frases": [
+        "¡Así que hoy empieza el interrail! Once ciudades, contando la nuestra, y vuelta a casa.",
+        "¿Sabíais que la Sagrada Família se empezó en 1882?",
+        "Haced la mochila con quien organiza los juegos y luego id a la estación."]},
+      "minijuego": {"tipo": "atrapa", "titulo": "Haz la mochila",
+        "ayuda": "Moveos a los lados. Atrapad camisetas y pasaportes y esquivad las piedras.",
+        "buenos": ["camiseta", "pasaporte"], "malos": ["piedra"]},
+      "salida": [{"medio": "tren"}]
+    },
+    {
+      "id": "amsterdam", "nombre": "Ámsterdam", "pais": "Países Bajos", "lat": 52.37, "lon": 4.90,
+      "mapa": "amsterdam", "monumento": "molino",
+      "tema": {"cesped": "#7dbb62", "adoquin": "#c9a58f", "agua": "#4d8fae", "arboles": "redondo",
+               "muros": ["#8c3f36", "#3f4a5c", "#b5713f", "#5c2f33"], "tejados": ["#4a3a3a", "#38404f"],
+               "tejado": "escalonado", "pisos": 3},
+      "personaje": {"nombre": "Sanne", "frases": [
+        "¡Cuidado con las bicis! Dicen que aquí hay más bicis que habitantes.",
+        "Los canales del centro son Patrimonio de la Humanidad desde 2010."]},
+      "minijuego": {"tipo": "carriles", "titulo": "Bicis por los canales",
+        "ayuda": "Cambiad de carril a izquierda y derecha. Recoged estrellas y esquivad los obstáculos.",
+        "estilo": "bici"},
+      "salida": [{"medio": "tren"}]
+    },
+    {
+      "id": "bruselas", "nombre": "Bruselas", "pais": "Bélgica", "lat": 50.85, "lon": 4.35,
+      "mapa": "bruselas", "monumento": "atomium",
+      "tema": {"cesped": "#79b565", "adoquin": "#bdb3a8", "agua": "#4d93b8", "arboles": "redondo",
+               "muros": ["#d8c49a", "#b98e5a", "#e6dcc0", "#9c7350"], "tejados": ["#5a5f70", "#474c5c"],
+               "tejado": "escalonado", "pisos": 3},
+      "personaje": {"nombre": "Lucas", "frases": [
+        "El Atomium se construyó para la Expo del 58 y mide 102 metros.",
+        "Sus nueve esferas representan un cristal de hierro ampliado 165 000 millones de veces.",
+        "Y sí: lo de los gofres y el chocolate va en serio."]},
+      "minijuego": {"tipo": "atrapa", "titulo": "Lluvia de gofres",
+        "ayuda": "Moveos a los lados. Atrapad gofres y chocolate, ¡y que no os moje la lluvia!",
+        "buenos": ["gofre", "chocolate"], "malos": ["gota"]},
+      "salida": [{"medio": "tren"}]
+    },
+    {
+      "id": "luxemburgo", "nombre": "Luxemburgo", "pais": "Luxemburgo", "lat": 49.61, "lon": 6.13,
+      "mapa": "luxemburgo", "monumento": "viaducto",
+      "tema": {"cesped": "#6fae5c", "adoquin": "#cdbfa5", "agua": "#4a98a8", "arboles": "redondo",
+               "muros": ["#eadfc6", "#e2c9a0", "#f3ecda", "#d8b98f"], "tejados": ["#4c5568", "#3d4558"],
+               "tejado": "cuatro_aguas", "pisos": 2},
+      "personaje": {"nombre": "Claire", "frases": [
+        "Desde 2020 el transporte público es gratis en todo el país.",
+        "El casco antiguo y sus fortificaciones son Patrimonio de la Humanidad desde 1994."]},
+      "minijuego": {"tipo": "trivia", "titulo": "El gran trivial ducal",
+        "ayuda": "Caminad hasta la plataforma con la respuesta correcta antes de que acabe el tiempo.",
+        "preguntas": [
+          {"texto": "¿Qué tipo de Estado es Luxemburgo?", "opciones": ["Un reino", "Un gran ducado", "Una república"], "correcta": 1},
+          {"texto": "¿Qué es gratis en todo el país desde 2020?", "opciones": ["El transporte público", "Los museos", "El café"], "correcta": 0},
+          {"texto": "¿Cuál de estos es un idioma administrativo del país?", "opciones": ["Italiano", "Neerlandés", "Alemán"], "correcta": 2},
+          {"texto": "¿Cómo se llaman las galerías defensivas excavadas en la roca?", "opciones": ["Catacumbas", "Casamatas", "Mazmorras"], "correcta": 1},
+          {"texto": "¿Qué barrio está abajo, junto al río Alzette?", "opciones": ["Grund", "Jordaan", "Gràcia"], "correcta": 0}
+        ]},
+      "salida": [{"medio": "tren"}]
+    },
+    {
+      "id": "estrasburgo", "nombre": "Estrasburgo", "pais": "Francia", "lat": 48.57, "lon": 7.75,
+      "mapa": "estrasburgo", "monumento": "catedral",
+      "tema": {"cesped": "#7fb85e", "adoquin": "#d0b8a0", "agua": "#4c9c9c", "arboles": "redondo",
+               "muros": ["#f5ead0", "#f0c987", "#e8a08a", "#b8d0c0"], "tejados": ["#9c4a35", "#84402f"],
+               "tejado": "dos_aguas", "pisos": 2, "entramado": true},
+      "personaje": {"nombre": "Élodie", "frases": [
+        "La catedral fue el edificio más alto del mundo entre 1647 y 1874: 142 metros.",
+        "Se planearon dos torres, pero solo una llegó a tener aguja.",
+        "La Petite France, con sus casas de entramado, se disfruta muy bien en barca."]},
+      "minijuego": {"tipo": "remo", "titulo": "Barca por la Petite France",
+        "ayuda": "Remad a la vez: pulsad izquierda o derecha cuando la flecha llegue al círculo."},
+      "salida": [{"medio": "tren"}]
+    },
+    {
+      "id": "basilea", "nombre": "Basilea", "pais": "Suiza", "lat": 47.56, "lon": 7.59,
+      "mapa": "basilea", "monumento": "munster",
+      "tema": {"cesped": "#74b862", "adoquin": "#c9bcae", "agua": "#3f9c8f", "arboles": "redondo",
+               "muros": ["#f2e8d5", "#d98a78", "#a9c4b4", "#e8cf9a"], "tejados": ["#8f4438", "#6e3b33"],
+               "tejado": "dos_aguas", "pisos": 2},
+      "personaje": {"nombre": "Jonas", "frases": [
+        "Aquí se juntan tres países: Suiza, Francia y Alemania.",
+        "En verano nos dejamos llevar por el Rin con la ropa en una bolsa estanca, el Wickelfisch."]},
+      "minijuego": {"tipo": "carriles", "titulo": "A nado por el Rin",
+        "ayuda": "Dejaos llevar y cambiad de carril. Recoged estrellas y esquivad los obstáculos.",
+        "estilo": "nado"},
+      "salida": [{"medio": "tren"}]
+    },
+    {
+      "id": "salzburgo", "nombre": "Salzburgo", "pais": "Austria", "lat": 47.80, "lon": 13.05,
+      "mapa": "salzburgo", "monumento": "fortaleza",
+      "tema": {"cesped": "#6cb35f", "adoquin": "#d8cdb8", "agua": "#5aa5b5", "arboles": "pino",
+               "muros": ["#f4e3b0", "#f0c8c0", "#d5e3c8", "#f7f0e0"], "tejados": ["#58695c", "#7a5648"],
+               "tejado": "cuatro_aguas", "pisos": 2},
+      "personaje": {"nombre": "Anna", "frases": [
+        "Mozart nació aquí en 1756. ¡Lo veréis hasta en los bombones!",
+        "La fortaleza de Hohensalzburg se empezó a construir en 1077."]},
+      "minijuego": {"tipo": "atrapa", "titulo": "Lluvia de notas",
+        "ayuda": "Moveos a los lados. Atrapad las notas y esquivad los rayos.",
+        "buenos": ["nota"], "malos": ["trueno"]},
+      "salida": [{"medio": "tren"}]
+    },
+    {
+      "id": "bled", "nombre": "Bled", "pais": "Eslovenia", "lat": 46.37, "lon": 14.11,
+      "mapa": "bled", "monumento": "isla",
+      "tema": {"cesped": "#5fae5a", "adoquin": "#cfc3a8", "agua": "#36a3a8", "arboles": "pino",
+               "muros": ["#f7f1e0", "#e8d5b0", "#f0e0c8"], "tejados": ["#8a5a3f", "#6f4836"],
+               "tejado": "dos_aguas", "pisos": 1},
+      "personaje": {"nombre": "Matej", "frases": [
+        "Para subir a la iglesia de la isla hay 99 escalones.",
+        "Dicen que si tocas la campana, se cumple tu deseo.",
+        "Y no os vayáis sin probar la kremšnita, el pastel de crema."]},
+      "minijuego": {"tipo": "remo", "titulo": "Remo hasta la isla",
+        "ayuda": "Remad a la vez: pulsad izquierda o derecha cuando la flecha llegue al círculo."},
+      "salida": [{"medio": "tren"}]
+    },
+    {
+      "id": "zagreb", "nombre": "Zagreb", "pais": "Croacia", "lat": 45.81, "lon": 15.98,
+      "mapa": "zagreb", "monumento": "san_marcos",
+      "tema": {"cesped": "#7ab45c", "adoquin": "#c8c0b4", "agua": "#4d93b8", "arboles": "redondo",
+               "muros": ["#f2d58a", "#e8c0a0", "#c9d8c0", "#f5ead5"], "tejados": ["#b5563c", "#9c4a35"],
+               "tejado": "dos_aguas", "pisos": 2},
+      "personaje": {"nombre": "Ivana", "frases": [
+        "El funicular mide solo 66 metros: es de los más cortos del mundo.",
+        "Fijaos en el tejado de San Marcos: las tejas forman dos escudos."]},
+      "minijuego": {"tipo": "trivia", "titulo": "Trivial de Zagreb",
+        "ayuda": "Caminad hasta la plataforma con la respuesta correcta antes de que acabe el tiempo.",
+        "preguntas": [
+          {"texto": "¿Qué prenda tiene origen croata?", "opciones": ["La boina", "La bufanda", "La corbata"], "correcta": 2},
+          {"texto": "¿Qué museo tan peculiar hay en Zagreb?", "opciones": ["El de las Relaciones Rotas", "El del Gofre", "El de los Relojes de Cuco"], "correcta": 0},
+          {"texto": "¿Qué dibujan las tejas de la iglesia de San Marcos?", "opciones": ["Un gallo", "Dos escudos", "Un reloj de sol"], "correcta": 1},
+          {"texto": "¿A qué hora dispara cada día el cañón de la torre Lotrščak?", "opciones": ["A las ocho", "A medianoche", "A mediodía"], "correcta": 2},
+          {"texto": "¿Qué moneda usa Croacia desde 2023?", "opciones": ["El euro", "La kuna", "El florín"], "correcta": 0}
+        ]},
+      "salida": [{"medio": "tren", "hasta": {"nombre": "Split (puerto)", "lat": 43.51, "lon": 16.44}}, {"medio": "ferry"}]
+    },
+    {
+      "id": "hvar", "nombre": "Hvar", "pais": "Croacia", "lat": 43.17, "lon": 16.44,
+      "dibujo": {"lat": 42.55, "lon": 16.0},
+      "mapa": "hvar", "monumento": "fuerte",
+      "tema": {"cesped": "#a9b860", "adoquin": "#f0e6cf", "agua": "#2fb0cf", "arboles": "cipres",
+               "muros": ["#f3ead2", "#e8dcc0", "#f7f2e4"], "tejados": ["#d97a4a", "#c8693f"],
+               "tejado": "dos_aguas", "pisos": 2},
+      "personaje": {"nombre": "Luka", "frases": [
+        "Hvar es famosa por el sol y por sus campos de lavanda.",
+        "El teatro se abrió en 1612: es uno de los teatros públicos más antiguos de Europa."]},
+      "minijuego": {"tipo": "atrapa", "titulo": "Cosecha de lavanda",
+        "ayuda": "Moveos a los lados. Atrapad la lavanda y dejad tranquilas a las abejas.",
+        "buenos": ["lavanda"], "malos": ["abeja"]},
+      "salida": [{"medio": "ferry"}]
+    },
+    {
+      "id": "split", "nombre": "Split", "pais": "Croacia", "lat": 43.51, "lon": 16.44,
+      "mapa": "split", "monumento": "palacio",
+      "tema": {"cesped": "#9cba66", "adoquin": "#f2ead8", "agua": "#2f9fd0", "arboles": "palmera",
+               "muros": ["#f0e4c8", "#e6d3ae", "#f7f0de"], "tejados": ["#cf7145", "#b9603c"],
+               "tejado": "dos_aguas", "pisos": 2},
+      "personaje": {"nombre": "Marija", "frases": [
+        "El palacio de Diocleciano tiene unos 1700 años.",
+        "Y no es una ruina: todavía hay gente viviendo dentro de sus murallas."]},
+      "minijuego": {"tipo": "carriles", "titulo": "Kayak por la costa",
+        "ayuda": "Cambiad de carril a izquierda y derecha. Recoged estrellas y esquivad los obstáculos.",
+        "estilo": "kayak"},
+      "salida": [{"medio": "avion"}]
+    },
+    {
+      "id": "barcelona_vuelta", "nombre": "Barcelona", "pais": "España", "lat": 41.39, "lon": 2.17,
+      "mapa": "barcelona", "monumento": "sagrada",
+      "tema": {"cesped": "#8fc267", "adoquin": "#f0c9a0", "agua": "#4a8fc8", "arboles": "palmera",
+               "muros": ["#f0d9a8", "#e8b88a", "#f4e6c8", "#d99f77"], "tejados": ["#c8693f", "#b5573a"],
+               "tejado": "plano", "pisos": 3, "cielo": "#ffc890"},
+      "personaje": {"nombre": "Montse", "frases": [
+        "¡Ya estáis de vuelta! Se os ve en la cara que ha sido un viajazo.",
+        "Id a la estación para ver el resumen del viaje."]}
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+# --- Godot 4 ---
+# Caché e importaciones: se regeneran solas al abrir el proyecto.
+# Los ficheros *.import y *.uid SÍ se guardan en git.
+.godot/
+.nomedia
+*.translation
+*.tmp
+
+# Credenciales de exportación (firmas, contraseñas...)
+export_credentials.cfg
+*.keystore
+*.jks
+
+# Juego exportado
+/build/
+/builds/
+/export/
+/exports/
+*.pck
+*.exe
+*.x86_64
+*.dmg
+*.apk
+*.aab
+
+# Exportación a Android
+/android/
+
+# C# (por si algún día se usa la versión .NET)
+.mono/
+data_*/
+mono_crash.*.json
+
+# --- Fotos personales ---
+# El juego guarda las fotos fuera del repositorio (en user://), pero si
+# dejáis los originales en una de estas carpetas no se subirán a GitHub.
+/fotos/
+/photos/
+/fotos_originales/
+
+# --- Python (tools/) ---
+__pycache__/
+*.py[cod]
+.venv/
+
+# --- Editores y sistema ---
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Registros ---
+*.log
+/tests/tmp/
